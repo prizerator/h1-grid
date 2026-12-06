@@ -8,7 +8,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Install · h1-grid 9.12.17</title>
+<title>Install · h1-grid 9.12.18</title>
 <style>
   /* light: the coral and the dim brown darkened just enough for 4.5:1 on the cream (and white on the coral) */
   :root { --bg: #faf4e8; --fg: #48392f; --dim: #6e5c4b; --accent: #b84a1e; --on-accent: #fff; --bad: #a3271b; --focus: #1f6fd1; }
@@ -63,7 +63,7 @@
 <body>
 <main>
   <button type="button" class="lang" id="lang" lang="ja">日本語</button>
-  <h1>Install h1-grid 9.12.17</h1>
+  <h1>Install h1-grid 9.12.18</h1>
   <p data-t="intro">Connect the FM-1 by USB, then press Install. It works in Chrome or Edge; the browser asks once to allow MIDI: allow it.</p>
   <p><b>По-русски:</b> подключите FM-1 кабелем → <b>Install</b> → разрешите MIDI. Кабель не трогать, пока прибор сам не перезапустится. Галочку m-bootloader ставить не нужно.</p>
   <p data-t="warn">Do not unplug the USB cable while writing.</p>
@@ -1099,7 +1099,7 @@ const log = (t) => {
   if (atEnd) el.scrollTop = el.scrollHeight;
 };
 let image = null, boot = null, res = null;
-const meta = {"version": "9.12.17", "product": "FM-1_481091217", "pkg": "../firmware/h1-grid-9.12.17.fwsc", "backup": false, "res": null, "boot": {"pkg": "../firmware/m-bootloader-2.3.fwsc", "version": "2.3", "sha256": "0299c41368f6d5d8f39776b3cad597a1c95677c27f3ca855c29368daf3d1d4e0"}};
+const meta = {"version": "9.12.18", "product": "FM-1_481091218", "pkg": "../firmware/h1-grid-9.12.18.fwsc", "backup": false, "res": null, "boot": {"pkg": "../firmware/m-bootloader-2.3.fwsc", "version": "2.3", "sha256": "0299c41368f6d5d8f39776b3cad597a1c95677c27f3ca855c29368daf3d1d4e0"}};
 /* the firmware's own steps around an install (its site's install_app script, or none): before(midi, ui) runs before
    anything is written, may ask (ui.ask) and returns its state, or false to stop there; after(midi, ui, state) once
    the new firmware has started (it waits for it itself). A failure in after is said, the install stays done */
