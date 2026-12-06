@@ -3,7 +3,7 @@
 Прошивка для синтезатора **M-VAVE FM-1** на основе [h1](https://github.com/jakehandy/h1) (Jake Handy).
 Неофициальная: ставится на свой риск.
 
-**С телефона:** откройте https://prizerator.github.io/fm1-screen/. Там три кнопки:
+**С телефона:** откройте https://prizerator.github.io/h1-grid/. Там три кнопки:
 - экран прибора на телефоне;
 - скачать прошивку;
 - эта инструкция;
@@ -26,15 +26,15 @@
 - **ENVELOPE 2,** 22 гаммы, метроном только при записи.
 - **Подсказки:** держать EDIT — скрытые сочетания этого экрана.
 
-**Шпаргалка по кнопкам** (все сочетания и удержания на одной странице): [открыть на сайте](https://prizerator.github.io/fm1-screen/controls.html) · [CONTROLS_RU.md](CONTROLS_RU.md).
+**Шпаргалка по кнопкам** (все сочетания и удержания на одной странице): [открыть на сайте](https://prizerator.github.io/h1-grid/controls.html) · [CONTROLS_RU.md](CONTROLS_RU.md).
 
 Полное описание кнопок — в [MANUAL_RU.md](MANUAL_RU.md).
 
 ## Установка — проще всего
-На компьютере в **Chrome или Edge** откройте https://prizerator.github.io/fm1-screen/install/, подключите FM-1 кабелем, нажмите **Connect**, потом **Install**. Ничего ставить не нужно.
+На компьютере в **Chrome или Edge** откройте https://prizerator.github.io/h1-grid/install/, подключите FM-1 кабелем, нажмите **Connect**, потом **Install**. Ничего ставить не нужно.
 
 ## Установка через Python (запасной путь, Windows)
-1. Скачайте архив из [Releases](https://github.com/prizerator/fm1-screen/releases/latest) и распакуйте.
+1. Скачайте архив из [Releases](https://github.com/prizerator/h1-grid/releases/latest) и распакуйте.
 2. Установите [Python 3](https://www.python.org/downloads/), поставив галочку «Add python.exe to PATH».
 3. Подготовьте FM-1: он включён как обычно и заряжен, кабель с передачей данных воткнут прямо в компьютер, без хаба.
 4. Запустите `install.bat`. Установка идёт около минуты. Не трогайте кабель, пока прибор сам не перезагрузится.
@@ -47,7 +47,7 @@ python installer/fm1_install.py h1-grid-2026-12-04.fwsc
 
 ## Экран прибора на телефоне
 Нужны Android и Chrome.
-1. Откройте [screen.html](https://prizerator.github.io/fm1-screen/screen.html).
+1. Откройте [screen.html](https://prizerator.github.io/h1-grid/screen.html).
 2. Подключите FM-1 кабелем и нажмите **Connect**.
 
 Управлять прибором с телефона нельзя, только смотреть. Чтобы страница открывалась одной иконкой: меню Chrome → «Добавить на главный экран».
@@ -59,4 +59,4 @@ python installer/fm1_install.py h1-grid-2026-12-04.fwsc
 - M-VAVE и FM-1 — товарные знаки их владельцев. Проект с M-VAVE не связан.
 
 ---
-**English:** h1-grid is an unofficial M-VAVE FM-1 firmware based on h1 by Jake Handy (MIT): step grid with knob locks, knob recording, a layer view with song parts, per-sound channel strip and sends, master bus, delay time in ms, the arp kept across presets. Download it from Releases and run `install.bat` (Python 3 needed). The screen mirror for Android Chrome: https://prizerator.github.io/fm1-screen/screen.html
+**English:** h1-grid is an unofficial M-VAVE FM-1 firmware based on h1 by Jake Handy (MIT): step grid with knob locks, knob recording, a layer view with song parts, per-sound channel strip and sends, master bus, delay time in ms, the arp kept across presets. Download it from Releases and run `install.bat` (Python 3 needed). The screen mirror for Android Chrome: https://prizerator.github.io/h1-grid/screen.html
